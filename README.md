@@ -29,7 +29,3 @@ I work on data platforms and on the AI solutions that run on top of them. My foc
 - 💬 **Ask me about** data engineering, lakehouse architectures, applied AI, or Power BI.
 - 🏗️ **Fun fact:** I studied quantity surveying and spent 7 years in direct client sales before moving into data. It still helps me connect what the business needs with what we build.
 - 📫 **Reach me** on [LinkedIn](https://www.linkedin.com/in/saulocl/).
-
-<p align="center">
-  <img src="/github-metrics.svg" alt="GitHub activity metrics" width="600">
-</p>
